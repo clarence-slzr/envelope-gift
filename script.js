@@ -12,10 +12,9 @@
     const readAgainBtn = document.getElementById('readAgainBtn');
     const backBtn = document.getElementById('backBtn');
 
-    // ---- Deep Tagalog Poems per song ----
     const letters = {
         'aphrodite': `Kung ang langit ay may boses,
-Marahil ito ay ang iyong pangalan—
+Marahil ito ay ang iyong pangalan
 Isang bulong na hindi nauubos,
 Isang awit na hindi natatapos.
 
@@ -23,7 +22,7 @@ May mga gabing kay tagal kong hinintay
 Ang isang sagot mula sa mga bituin.
 Ngunit sa bawat pagsikat ng araw,
 Nalaman kong ang hinahanap ko pala
-Ay hindi nasa langit—
+Ay hindi nasa langit
 Kundi sa isang sulyap,
 Isang ngiti,
 Isang presensyang kayang pumawi
@@ -39,15 +38,15 @@ Ng iyong pagkatao.
 Marahil ang ilang bagay ay
 Hindi kailangang pangalanan.
 Tulad ng hanging humahaplos
-Sa iyong mukha sa madaling araw—
+Sa iyong mukha sa madaling araw
 Alam mong totoo ito,
 Kahit hindi mo ito nakikita.
 
 — sa isang diyosang hindi ko kilala,
 ngunit parang nakilala ko na
-sa ibang buhay. 🌙`,
+sa ibang buhay. `,
 
-        'ballkat-baywang': `Ang katawan ay may sariling alaala—
+        'ballkat-baywang': `Ang katawan ay may sariling alaala
 Natatandaan nito ang bawat haplos,
 Bawat yakap,
 Bawat sandaling tila tumigil ang oras.
@@ -56,7 +55,7 @@ May mga ritmong hindi kayang sabihin ng mga salita,
 Mga indayog na nagiging tulang
 Hindi na kailangang bigkasin.
 Ang pag-ibig ay hindi lamang
-Nakikita sa mga mata—
+Nakikita sa mga mata
 Nararamdaman din ito sa galaw ng katawan,
 Sa kung paano ito sumasayaw
 Kahit walang musikang tumutugtog.
@@ -64,7 +63,7 @@ Kahit walang musikang tumutugtog.
 Ang distansya ay hindi hadlang
 Kung ang kaluluwa ay magkakasundo.
 Ang katawan ay nakakahanap ng paraan
-Upang magtagpo kahit magkalayo—
+Upang magtagpo kahit magkalayo
 Tulad ng hangin na humahaplos
 Sa balat sa gitna ng gabi,
 Alam mong naroon siya,
@@ -72,25 +71,25 @@ Kahit hindi mo siya nakikita.
 
 Marahil ang pag-ibig ay
 Hindi kailangang ipaliwanag.
-Ito ay nararamdaman lamang—
+Ito ay nararamdaman lamang
 Sa bawat hakbang,
 Sa bawat indayog,
 Sa bawat sandaling tila
 Ang mundo ay tumigil
 Para sa inyong dalawa.
 
-— sa isang sayaw na hindi ko alam
+sa isang sayaw na hindi ko alam
 kung kailan magsisimula,
 ngunit alam kong hindi ko
-nais na matapos. 💃`,
+nais na matapos. `,
 
         'happy-ending': `Ang wakas ay hindi laging
-Katapusan ng kwento—
+Katapusan ng kwento
 Minsan, ito ang simula ng isa pang himala
 Na hindi mo inaasahan.
 
 May mga pag-ibig na dumadaan
-Na parang bituin sa kalangitan—
+Na parang bituin sa kalangitan
 Mabilis, ngunit nag-iiwan ng liwanag
 Na hindi mo kayang kalimutan.
 Kahit na kumupas na ito,
@@ -101,7 +100,7 @@ Sa bawat paghinga mo.
 
 Ang pag-ibig ay hindi
 Nasusukat sa tagal ng panahon.
-Ito ay nasusukat sa lalim—
+Ito ay nasusukat sa lalim
 Kung gaano ka nito binago,
 Kung gaano ka nito pinabago,
 Kung paano ka nito ginawang
@@ -117,10 +116,10 @@ Ang bawat pag-ibig ay may aral,
 At ang bawat wakas ay may bagong simula
 Na naghihintay sa iyo.
 
-— para sa isang kwentong
+para sa isang kwentong
 hindi ko alam kung paano isusulat,
 ngunit handa akong basahin
-hanggang sa huling pahina. 💫`
+hanggang sa huling pahina.`
     };
 
     // ---- state ----
