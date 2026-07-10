@@ -42,7 +42,7 @@ Sa iyong mukha sa madaling araw
 Alam mong totoo ito,
 Kahit hindi mo ito nakikita.
 
-— sa isang diyosang hindi ko kilala,
+sa isang diyosang hindi ko kilala,
 ngunit parang nakilala ko na
 sa ibang buhay. `,
 
@@ -122,7 +122,7 @@ ngunit handa akong basahin
 hanggang sa huling pahina.`
     };
 
-    // ---- state ----
+   
     let isOpen = false;
     let isTyping = false;
     let typingInterval = null;
