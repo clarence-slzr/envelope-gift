@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>💌 envelope · for you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Caveat:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-decoration">
+        <span class="flower">🌸</span>
+        <span class="flower">🌷</span>
+        <span class="flower">🌺</span>
+        <span class="flower">🌸</span>
+        <span class="flower">🌷</span>
+        <span class="flower">🌺</span>
+        <span class="flower">🌸</span>
+        <span class="flower">🌷</span>
+        <span class="flower">🌺</span>
+        <span class="flower">🌸</span>
+    </div>
+
+    <div class="app" id="app">
+
+    
+        <div class="landing" id="landing">
+            <div class="envelope-wrapper envelope-float" id="envelopeWrapper">
+                <svg class="envelope-svg" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Envelope body -->
+                    <rect x="4" y="18" width="112" height="58" rx="4" fill="#FF8FA3" />
+                    <rect x="4" y="18" width="112" height="58" rx="4" fill="url(#envGrad)" />
+                    <!-- Flap (top) -->
+                    <path class="flap-path" d="M4 18 L60 42 L116 18 L60 2 L4 18Z" fill="#FF6B81" stroke="#FF6B81"
+                        stroke-width="0.8" />
+                    <!-- Paper (hidden inside) -->
+                    <g class="paper-group">
+                        <rect x="18" y="28" width="84" height="42" rx="4" fill="#FFFDF7" stroke="#f0e8e8"
+                            stroke-width="0.5" />
+                        <line x1="28" y1="38" x2="92" y2="38" stroke="#e0d6d6" stroke-width="1.2"
+                            stroke-linecap="round" />
+                        <line x1="28" y1="46" x2="82" y2="46" stroke="#e0d6d6" stroke-width="1.2"
+                            stroke-linecap="round" />
+                        <line x1="28" y1="54" x2="86" y2="54" stroke="#e0d6d6" stroke-width="1.2"
+                            stroke-linecap="round" />
+                    </g>
+                    <defs>
+                        <linearGradient id="envGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#FF9DB0" />
+                            <stop offset="100%" stop-color="#FF7A94" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <div class="title-main">I made something for you.</div>
+            <div class="title-sub">Open it whenever you're ready.</div>
+        </div>
+
+        <div class="letter-card" id="letterCard">
+            <div class="letter-text" id="letterText"></div>
+            <div class="letter-actions">
+                <button class="btn btn-outline" id="readAgainBtn">Read Again</button>
+                <button class="btn btn-primary" id="backBtn">Back</button>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="modalOverlay">
+            <div class="modal-box">
+                <div class="modal-title">Choose one</div>
+                <select class="modal-select" id="songSelect">
+                    <option value="aphrodite">Aphrodite</option>
+                    <option value="ballkat-baywang">Ang Ballkat at Baywang</option>
+                    <option value="happy-ending">Happy Ending</option>
+                </select>
+                <button class="modal-btn" id="modalContinueBtn">Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
