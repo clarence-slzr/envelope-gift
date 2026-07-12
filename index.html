@@ -8,12 +8,19 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Caveat:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Caveat:wght@400;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <!-- Background Petals -->
+    <div class="bg-petals" id="bgPetals"></div>
+
+    <!-- Confetti Container -->
+    <div id="confettiContainer"></div>
+
+    <!-- Floating Flowers -->
     <div class="bg-decoration">
         <span class="flower">🌸</span>
         <span class="flower">🌷</span>
@@ -29,17 +36,25 @@
 
     <div class="app" id="app">
 
-    
+        <!-- Now Playing Bar -->
+        <div class="now-playing" id="nowPlaying">
+            <span class="music-note">🎵</span>
+            <span class="song-title" id="songTitle">Panata</span>
+            <div class="music-visualizer" id="musicVisualizer">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+            </div>
+            <button class="volume-toggle" id="volumeToggle">🔊</button>
+        </div>
+
         <div class="landing" id="landing">
             <div class="envelope-wrapper envelope-float" id="envelopeWrapper">
+                <div class="tap-hint" id="tapHint"> tap to open</div>
                 <svg class="envelope-svg" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Envelope body -->
                     <rect x="4" y="18" width="112" height="58" rx="4" fill="#FF8FA3" />
                     <rect x="4" y="18" width="112" height="58" rx="4" fill="url(#envGrad)" />
-                    <!-- Flap (top) -->
                     <path class="flap-path" d="M4 18 L60 42 L116 18 L60 2 L4 18Z" fill="#FF6B81" stroke="#FF6B81"
                         stroke-width="0.8" />
-                    <!-- Paper (hidden inside) -->
                     <g class="paper-group">
                         <rect x="18" y="28" width="84" height="42" rx="4" fill="#FFFDF7" stroke="#f0e8e8"
                             stroke-width="0.5" />
@@ -57,13 +72,24 @@
                         </linearGradient>
                     </defs>
                 </svg>
+                <div class="envelope-glow"></div>
             </div>
             <div class="title-main">I made something for you.</div>
             <div class="title-sub">Open it whenever you're ready.</div>
         </div>
 
         <div class="letter-card" id="letterCard">
+            <div class="letter-header">
+                <span class="letter-date" id="letterDate">July 12, 2026</span>
+                <span class="letter-mood" id="letterMood">🌙</span>
+            </div>
+            <div class="letter-divider">✧</div>
             <div class="letter-text" id="letterText"></div>
+            <div class="letter-divider">✧</div>
+            <div class="letter-signature">
+                <span class="signature-line">-Choose calm over chaos.</span>
+                <span class="signature-name">clarence</span>
+            </div>
             <div class="letter-actions">
                 <button class="btn btn-outline" id="readAgainBtn">Read Again</button>
                 <button class="btn btn-primary" id="backBtn">Back</button>
@@ -72,13 +98,14 @@
 
         <div class="modal-overlay" id="modalOverlay">
             <div class="modal-box">
-                <div class="modal-title">Choose one</div>
+                <div class="modal-title">🎵 Choose your song</div>
                 <select class="modal-select" id="songSelect">
-                    <option value="aphrodite">Aphrodite</option>
-                    <option value="ballkat-baywang">Ang Ballkat at Baywang</option>
-                    <option value="happy-ending">Happy Ending</option>
+                    <option value="panata"> Panata</option>
+                    <option value="coldplay"> Coldplay</option>
+                    <option value="itolamang"> Ito lamang</option>
+                    <option value="magnolia"> Magnolia</option>
                 </select>
-                <button class="modal-btn" id="modalContinueBtn">Continue</button>
+                <button class="modal-btn" id="modalContinueBtn">Open Envelope 💌</button>
             </div>
         </div>
     </div>
