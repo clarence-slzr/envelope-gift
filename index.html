@@ -36,15 +36,26 @@
 
     <div class="app" id="app">
 
+        <!-- Dark Mode Toggle -->
+        <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+            🌙
+        </button>
+
         <!-- Now Playing Bar -->
         <div class="now-playing" id="nowPlaying">
             <span class="music-note">🎵</span>
-            <span class="song-title" id="songTitle">Panata</span>
+            <span class="song-title" id="songTitle">Oh, Giliw</span>
             <div class="music-visualizer" id="musicVisualizer">
                 <span></span><span></span><span></span>
                 <span></span><span></span><span></span>
             </div>
             <button class="volume-toggle" id="volumeToggle">🔊</button>
+        </div>
+
+        <!-- Timer Counter -->
+        <div class="timer-container" id="timerContainer">
+            <span class="timer-label"> since you opened this</span>
+            <span class="timer-display" id="timerDisplay">00:00:00</span>
         </div>
 
         <div class="landing" id="landing">
@@ -90,8 +101,19 @@
                 <span class="signature-line">-Choose calm over chaos.</span>
                 <span class="signature-name">clarence</span>
             </div>
+
+            <!-- Gallery Section (Only visible in Dark Mode) -->
+            <div class="gallery-section" id="gallerySection">
+                <div class="gallery-title">Museum Gallery</div>
+                <div class="gallery-subtitle">A collection of moments</div>
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Gallery items will be inserted by JavaScript -->
+                </div>
+            </div>
+
             <div class="letter-actions">
                 <button class="btn btn-outline" id="readAgainBtn">Read Again</button>
+                <button class="btn btn-outline" id="shareBtn"> Share</button>
                 <button class="btn btn-primary" id="backBtn">Back</button>
             </div>
         </div>
@@ -100,12 +122,37 @@
             <div class="modal-box">
                 <div class="modal-title">🎵 Choose your song</div>
                 <select class="modal-select" id="songSelect">
-                    <option value="panata"> Panata</option>
-                    <option value="coldplay"> Coldplay</option>
-                    <option value="itolamang"> Ito lamang</option>
-                    <option value="magnolia"> Magnolia</option>
+                    <option value="ohgiliw">Oh, Giliw</option>
+                    <option value="pangakosayo">Pangako Sa'yo</option>
+                    <option value="lovemeforwhatiam"> Love Me For What I Am</option>
+                    <option value="panalangin"> Panalangin</option>
                 </select>
                 <button class="modal-btn" id="modalContinueBtn">Open Envelope 💌</button>
+            </div>
+        </div>
+
+        <!-- Share Modal -->
+        <div class="share-overlay" id="shareOverlay">
+            <div class="share-box">
+                <div class="share-title"> Share this moment</div>
+                <div class="share-message" id="shareMessage">"I made something for you. 💌"</div>
+                <div class="share-buttons">
+                    <button class="share-btn" id="copyLinkBtn"> Copy Link</button>
+                    <button class="share-btn" id="shareTwitterBtn"> Twitter</button>
+                    <button class="share-btn" id="shareFacebookBtn"> Facebook</button>
+                </div>
+                <button class="share-close" id="shareCloseBtn">✕ Close</button>
+            </div>
+        </div>
+
+        <!-- Lightbox for Gallery -->
+        <div class="lightbox" id="lightbox">
+            <button class="lightbox-close" id="lightboxClose">✕</button>
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev">‹</button>
+            <button class="lightbox-nav lightbox-next" id="lightboxNext">›</button>
+            <div class="lightbox-content">
+                <img class="lightbox-image" id="lightboxImage" src="" alt="Gallery image">
+                <div class="lightbox-caption" id="lightboxCaption"></div>
             </div>
         </div>
     </div>
