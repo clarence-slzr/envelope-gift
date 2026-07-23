@@ -39,39 +39,33 @@
     const gallerySection = document.getElementById('gallerySection');
 
     // ---- Only ONE song in dark mode ----
-    const DARK_MODE_SONG = 'ohgiliw';
+    const DARK_MODE_SONG = 'aphrodite';
 
-    // ---- Full Gallery Data (All photos for dark mode) ----
+    // ---- Gallery Data (6 PHOTOS: b, c, e, i, k, l) ----
     const galleryData = [
         {
+            image: 'b.jpg',
+            caption: 'A quiet moment, captured in light and shadow. Like the pause between heartbeats.'
+        },
+        {
             image: 'c.jpg',
-            caption: 'A quiet moment, captured in light and shadow. Like the pause between heartbeats.',
-            alt: 'Photo C'
-        },
-        {
-            image: 'u.jpg',
-            caption: 'In the soft glow of the afternoon, she became art without knowing it.',
-            alt: 'Photo U'
-        },
-        {
-            image: 't.jpg',
-            caption: 'Some smiles hold galaxies, and this one holds a universe I want to explore.',
-            alt: 'Photo T'
+            caption: 'In the soft glow of the afternoon, she became art without knowing it.'
         },
         {
             image: 'e.jpg',
-            caption: 'A canvas of existence, painted with the colors of her soul.',
-            alt: 'Photo E'
+            caption: 'Some smiles hold galaxies, and this one holds a universe I want to explore.'
+        },
+        {
+            image: 'i.jpg',
+            caption: 'A canvas of existence, painted with the colors of her soul.'
         },
         {
             image: 'k.jpg',
-            caption: 'Like a poem written in sunlight, beautiful and fleeting.',
-            alt: 'Photo K'
+            caption: 'Like a poem written in sunlight, beautiful and fleeting.'
         },
         {
-            image: 'o.jpg',
-            caption: 'And in that moment, time stopped, and all that remained was her.',
-            alt: 'Photo O'
+            image: 'l.jpg',
+            caption: 'And in that moment, time stopped, and all that remained was her.'
         }
     ];
 
@@ -84,13 +78,13 @@
     function startAutoScroll() {
         if (isAutoScrolling) return;
         if (!galleryGrid) return;
-        
+
         const items = galleryGrid.querySelectorAll('.gallery-item');
         if (items.length === 0) return;
-        
+
         isAutoScrolling = true;
         currentScrollIndex = 0;
-        
+
         items.forEach((item, i) => {
             item.classList.remove('gallery-active');
             item.style.opacity = '0.3';
@@ -99,29 +93,29 @@
         items[0].classList.add('gallery-active');
         items[0].style.opacity = '1';
         items[0].style.transform = 'scale(1)';
-        
+
         autoScrollInterval = setInterval(() => {
             if (!galleryGrid) return;
             const currentItems = galleryGrid.querySelectorAll('.gallery-item');
             if (currentItems.length === 0) return;
-            
+
             currentItems.forEach(item => {
                 item.classList.remove('gallery-active');
                 item.style.opacity = '0.3';
                 item.style.transform = 'scale(0.9)';
             });
-            
+
             currentScrollIndex = (currentScrollIndex + 1) % currentItems.length;
-            
+
             currentItems[currentScrollIndex].classList.add('gallery-active');
             currentItems[currentScrollIndex].style.opacity = '1';
             currentItems[currentScrollIndex].style.transform = 'scale(1)';
-            
+
             currentItems[currentScrollIndex].scrollIntoView({
                 behavior: 'smooth',
                 block: 'center'
             });
-            
+
         }, 4500);
     }
 
@@ -140,23 +134,22 @@
         }
     }
 
-    // ---- Render Gallery ----
+    // ---- Render Gallery (Single photo view) ----
     function renderGallery() {
         if (!galleryGrid) return;
-        
+
         galleryGrid.innerHTML = '';
         galleryData.forEach((item, index) => {
             const div = document.createElement('div');
             div.className = 'gallery-item';
             div.innerHTML = `
-                <img src="${item.image}" alt="${item.alt}" loading="lazy">
-                <span class="gallery-number">#${String(index + 1).padStart(2, '0')}</span>
+                <img src="${item.image}" alt="Gallery photo" loading="lazy">
                 <div class="gallery-caption">${item.caption}</div>
             `;
             div.addEventListener('click', () => openLightbox(index));
             galleryGrid.appendChild(div);
         });
-        
+
         if (document.documentElement.getAttribute('data-theme') === 'dark') {
             setTimeout(() => startAutoScroll(), 1000);
         }
@@ -182,7 +175,6 @@
     function updateLightbox() {
         const item = galleryData[currentLightboxIndex];
         lightboxImage.src = item.image;
-        lightboxImage.alt = item.alt;
         lightboxCaption.textContent = item.caption;
     }
 
@@ -200,14 +192,14 @@
     function toggleDarkMode() {
         const html = document.documentElement;
         const isDark = html.getAttribute('data-theme') === 'dark';
-        
+
         if (isDark) {
             html.removeAttribute('data-theme');
             darkToggle.textContent = '🌙';
             localStorage.setItem('theme', 'light');
             stopAutoScroll();
             showLightMode();
-            const currentSong = songSelect.value || 'ohgiliw';
+            const currentSong = songSelect.value || 'aphrodite';
             playSong(currentSong);
             if (isOpen) {
                 if (typingInterval) {
@@ -215,7 +207,7 @@
                     typingInterval = null;
                 }
                 letterTextEl.textContent = '';
-                typeLetter(() => {});
+                typeLetter(() => { });
             }
         } else {
             html.setAttribute('data-theme', 'dark');
@@ -273,136 +265,293 @@
         }
     }
 
-    // ---- Letter content (NEUTRAL, MYSTERIOUS, MAKES HER WONDER) ----
+    // ---- MGA LIHAM ----
     const letters = {
-        'ohgiliw': `May mga bagay na hindi mo kayang ipaliwanag.
-Mga sandaling tila ba may kahulugan,
-Ngunit hindi mo alam kung ano.
+        'aphrodite': `Alam mo ba kung bakit ang mga mata ang unang bahagi ng katawan na natutong umibig?
 
-May mga taong dumadaan sa buhay mo
-Na parang hangin ramdam mo,
-Ngunit hindi mo kayang hawakan.
-At may mga taong, kahit malayo,
-Parang nariyan lang palagi.
+Hindi dahil sa sila ang pinakamabilis.
 
-Napapansin mo ba ang maliliit na bagay?
-Ang paraan ng pagtingin,
-Ang mga salitang hindi mo sinasabi,
-Ang mga tanong na hindi mo tinatanong?
+Kundi dahil sila ang pinakatapat.
 
-Marahil ang sagot ay nasa harap mo lang.
-Marahil hindi mo lang ito nakikita,
-O baka naman, ayaw mo lang itong makita.
+Ang mga kamay ay maaaring magsinungaling. Ang mga labi ay maaaring mag-alinlangan. Ngunit ang mga mata—ang mga mata ay hindi marunong gumawa ng dahilan. Bago pa man mabuo ang isang salita, ang mga mata ay nakapagpasiya na.
 
-Pero minsan, ang mga bagay na
-Hindi mo kayang ipaliwanag
-Ay siyang mga bagay na
-Dapat mong pakinggan.`,
+At marahil iyan ang dahilan kung bakit ang mamihlapinatapai ay hindi lamang isang salita.
 
-        'pangakosayo': `May mga pangakong hindi mo kailangan sabihin.
-May mga salitang nananatili sa hangin,
-Hindi binibigkas, ngunit nararamdaman.
+Ito ay isang pag-amin.
 
-May mga oras na ang katahimikan
-Ay mas malakas pa sa sigaw.
-May mga sandali na ang pagtingin
-Ay mas maraming sinasabi kaysa salita.
+Isang pag-amin na ang katahimikan ay hindi kawalan ng salita. Ito ay isang wika isang wika ng mga bagay na hindi pa kayang bigkasin ng bibig, ngunit matagal nang alam ng puso.
 
-Hindi lahat ng bagay ay kailangan ng paliwanag.
-May mga bagay na basta na lang nararamdaman
-Tulad ng pagbabago ng panahon,
-Tulad ng pagdating ng umaga.
+Sinasabi ng mga Yaghan na ang pinakamahabang paglalakbay ay hindi ang pagitan ng dalawang lugar. Kundi ang pagitan ng dalawang pusong parehong handa na, ngunit parehong naghihintay.
 
-Kung may isang bagay na natutunan ko,
-Iyon ay ang pagtitiwala sa mga bagay na
-Hindi ko lubos na nauunawaan.
-Ang pagtanggap na may mga tanong na
-Hindi kailangang sagutin agad.
+At sa pagitan na iyon, nabubuhay ang lahat ng hindi nasabi.
 
-At sa mga sandaling iyon,
-Nalaman kong ang pinakamalalim na pangako
-Ay ang mga hindi mo kailangang sabihin.`,
+Ang lahat ng hindi nagawang hawakan.
 
-        'lovemeforwhatiam': `May mga bahagi ng ating sarili
-Na hindi natin ipinapakita sa lahat.
-Mga sugat na hindi pa gumagaling,
-Mga kwentong hindi pa handang ikwento.
+Ang lahat ng hindi sinadyang iwanan sa hangin.
 
-Ngunit may mga taong
-Kahit hindi mo ipakita ang lahat,
-Parang nakikita pa rin nila.
-Hindi dahil sa naghahanap sila,
-Kundi dahil alam nilang
-Mayroong higit pa sa nakikita.
+Ngunit paano kung ang katahimikan ay hindi sagot?
 
-Hindi ko alam kung napapansin mo,
-Ngunit may mga bagay na
-Hindi mo kailangang ipaliwanag.
-May mga bagay na
-Hindi mo kailangang patunayan.
+Paano kung ito ay tanong lamang na naghihintay ng tamang lakas ng loob?
 
-Ang pinakamagandang bagay
-Ay ang pagiging totoo
-Hindi perpekto, ngunit totoo.
-Hindi kumpleto, ngunit narito.
+Sapagkat ang pag-ibig ay hindi palaging nagsisimula sa sigaw.
 
-At sa pagiging totoo,
-Natuklasan kong
-Ang pinakamahalagang bagay
-Ay ang tanggapin ang sarili.`,
+Minsan, ito ay nagsisimula sa isang sulyap na tumagal ng isang segundo nang mas mahaba kaysa nararapat.
 
-        'panalangin': `May mga bagay na hindi mo kayang kontrolin.
-Mga pangyayaring hindi mo inaasahan,
-Mga taong dumadating at umaalis
-Nang walang paalam.
+Minsan, ito ay nagsisimula sa isang kamay na halos umabot.
 
-Ngunit sa kabila ng lahat ng ito,
-May isang bagay na nananatili
-Ang paniniwala na may dahilan ang lahat.
-Na ang bawat pagdating ay may aral,
-Ang bawat pag-alis ay may dahilan.
+Minsan, ito ay nagsisimula sa isang salitang hindi mo alam na kailangan mong sabihin hanggang sa makita mo ang mga mata ng taong dapat mong sabihan.
 
-Hindi ko alam kung naniniwala ka,
-Ngunit may mga bagay na
-Hindi natin kailangang maunawaan
-Upang maramdaman ang kahulugan nito.
+Kaya't kung sakaling tayo ay magtagpo sa sandaling iyon
 
-Tulad ng hangin,
-Hindi mo ito nakikita
-Ngunit alam mong naroon ito.
-Tulad ng liwanag,
-Hindi mo ito mahawakan
-Ngunit ramdam mo ang init nito.
+ang sandaling ang ating mga mata ay nagtanong na ng lahat,
 
-Marahil ang pagtitiwala
-Ay hindi tungkol sa pag-alam ng lahat.
-Ito ay tungkol sa pagtanggap
-Na may mga bagay na
-Hindi natin kailangang malaman.`
+at ang ating mga labi ay naghihintay pa rin
+
+nais kong malaman mo ito:
+
+Hindi ako natatakot sa katahimikan.
+
+Natatakot ako sa mga bagay na hindi na natutong magsalita.
+
+Natatakot ako sa mga salitang nanatili sa bibig,
+
+hanggang sa sila ay nalimutan na.
+
+Kaya't kung dumating ang sandaling iyon
+
+at umaasa akong darating ito
+
+huwag nating hayaang ang ating mga mata lamang ang maglakas-loob.
+
+Sapagkat ang pag-ibig na nananatili lamang sa sulyap
+
+ay isang pag-ibig na natutong mabuhay nang hindi humihinga.
+
+At hindi iyon ang pag-ibig na para sa atin.
+
+Alam mo, sa tuwing tahimik tayo, iniisip ko kung ano ang hindi mo sinasabi. Kung may mga salitang pinipigilan mo tulad ng mga salitang pinipigilan ko rin. At sa katahimikang iyon, parang nagkakaroon ng sariling wika ang ating mga puso. Isang wikang hindi kailangan ng tunog, ngunit puno ng kahulugan.
+
+Natatakot ako na baka isipin mong laro lang ang lahat ng ito. Na baka akala mo ay walang lalim ang bawat pag-uusap natin. Ngunit ang totoo, ang bawat salitang hindi mo sinasabi ay siyang binubuo ko ng mga tanong sa isip ko. Ang bawat pagtawa mo, ang bawat sandaling tumitingin ka sa akin na parang may gustong sabihin lahat ng iyon ay may bigat.
+
+At ang bigat na iyon, hindi ko kayang ipanggap na wala lang.
+
+Kaya't kung nababasa mo ito, sana ay malaman mong hindi ito laro.
+
+Sana ay malaman mong ang bawat salitang isinusulat ko ay may dugo at pawis at luha sa likod nito.
+
+Sana ay malaman mong hindi ako natatakot sa sagot.
+
+Natatakot ako sa panahong sasabihin mong wala lang pala ang lahat ng ito.`,
+
+        'blue': `Ang mga bituin ay hindi namamatay.
+
+Nagkukunwari lang silang nawawala.
+
+Sapagkat ang liwanag na iniwan nila ay patuloy na naglalakbay—sa kabila ng distansya, sa kabila ng panahon, sa kabila ng lahat ng bagay na nagsasabing wala na.
+
+Nakakatawa.
+
+Ang mga astronomo ay gumugugol ng kanilang buong buhay sa pag-aaral ng liwanag na matagal nang wala.
+
+At ako naman, ginugugol ko ang aking mga gabi sa pag-aaral ng liwanag na iniwan mo.
+
+Sapagkat ang pag-ibig ay hindi rin naman talaga nagsisimula sa kasalukuyan.
+
+Nagsisimula ito sa isang alaala ng isang bagay na hindi pa nangyayari.
+
+Sa isang pangungusap na hindi mo pa nasasabi, ngunit alam mong totoo.
+
+Sa isang distansya na hindi mo kayang sukatin, ngunit alam mong may naghihintay sa dulo.
+
+Napagtanto ko na ang bawat pag-uusap natin ay isang pagdating ng liwanag.
+
+Hindi ko nakikilala ang kung sino ka ngayon.
+
+Nakikilala ko ang liwanag ng kung sino ka
+
+ang liwanag na naglakbay ng mga taon bago makarating sa akin.
+
+At marahil iyon ang dahilan kung bakit ang pag-unawa ay hindi nagmamadali.
+
+Dahil ang liwanag ay hindi nagmamadali.
+
+Ito ay dumarating kapag handa na ang lahat.
+
+Kapag ang distansya ay nasukat na.
+
+Kapag ang dilim ay nagsawa nang maghintay.
+
+Kaya't kung mayroon mang bahagi ng iyo na hindi ko pa nakikita, hayaan mo itong maglakbay.
+
+Hindi ko kailangan ang agarang kasagutan.
+
+Kailangan ko ang liwanag na darating
+
+kahit gaano pa katagal.
+
+Sapagkat kung ang mga bituin ay nagtuturo sa akin ng isang bagay,
+
+iyon ay ang katotohanang ang pinakamagandang liwanag
+
+ay ang mga liwanag na naglakbay ng pinakamalayo
+
+bago tuluyang makarating sa mga mata ng isang taong handa nang tumingin.
+
+At alam mo ba, sa tuwing nag-uusap tayo, pakiramdam ko ay may bahagi ng iyo na hindi ko pa naaabot. May distansya na hindi ko kayang sukatin hindi pisikal, kundi emosyonal. At sa distansyang iyon, nagtataka ako kung may mga bagay bang hindi mo sinasabi dahil sa tingin mo'y hindi ko maiintindihan.
+
+Ngunit gusto kong malaman mo na handa akong maghintay. Handa akong tumanggap ng liwanag na darating kahit gaano pa katagal. Dahil ang mga bagay na mahalaga ay hindi dumarating nang madalian. Ang mga bagay na totoo ay nangangailangan ng panahon.
+
+At sa panahong iyon, matutuklasan ko kung sino ka talaga—hindi ang kung sino ka ngayon, kundi ang kung sino ka sa kabuuan ng iyong paglalakbay.
+
+Kaya't kung nag-aalala ka na baka hindi ko maintindihan, huwag. Dahil ang pag-unawa ay hindi nangyayari sa isang iglap. Ito ay nangyayari sa bawat pag-uusap, sa bawat pagtawa, sa bawat sandaling pinipili mong magtiwala.
+
+At kahit gaano katagal, handa akong maghintay para sa liwanag na iyon.`,
+
+        'troubadour': `Alam mo ba kung ano ang pinakamahirap na bahagi ng pagsusulat?
+
+Hindi ang paghahanap ng tamang salita.
+
+Hindi ang pagbuo ng wastong pangungusap.
+
+Kundi ang pagtanggap na ang lahat ng iyong isinusulat ay laging darating nang huli.
+
+Huli para sa sandaling iyon.
+
+Huli para sa damdaming iyon.
+
+Huli para sa taong dapat sanang nakabasa nito noong kailangan pa nila.
+
+Ngunit patuloy pa rin akong nagsusulat.
+
+Dahil ang pagsusulat ay hindi para sa kasalukuyan.
+
+Ang pagsusulat ay para sa kinabukasan.
+
+Para sa isang araw na babalikan mo ang mga salitang ito at sasabihin mo:
+
+"Ah, ito na pala ang ibig niyang sabihin noon."
+
+Sapagkat ang pag-ibig ay hindi nabubuhay sa mga salita.
+
+Nabubuhay ito sa pagitan ng mga salita.
+
+Sa kung ano ang hindi naisulat.
+
+Sa kung ano ang hindi nasabi.
+
+Sa kung ano ang nanatili sa pagitan ng dalawang pusong
+
+parehong naghahanap ng paraan upang magkaintindihan.
+
+Kaya't kung binabasa mo ito ngayon,
+
+alam mo na ang bawat linyang ito ay isang piraso ng isang bagay na matagal ko nang gustong sabihin
+
+ngunit hindi ko alam kung paano.
+
+Hanggang sa ngayon.
+
+Alam mo, madalas kong isipin na ang mga salita ay hindi sapat. Na kahit gaano ko pa kaganda isulat ang nararamdaman ko, may mga bagay pa rin na hindi kayang ipahayag ng wika. Ngunit patuloy pa rin akong nagsusulat hindi dahil sa naniniwala akong may magbabago, kundi dahil ito na lang ang paraan ko upang ipakita na ang lahat ng ito ay totoo.
+
+Na hindi ito laro.
+
+Na ang bawat salita ay may pinaghuhugutan ng bigat.
+
+Na ang bawat letra ay may bahagi ng akin na hindi ko kayang ibigay sa ibang paraan.
+
+Kaya't kung nababasa mo ito ngayon, sana ay malaman mong ang bawat linyang ito ay isang piraso ng aking puso na hindi ko kayang ipadala nang direkta. Sana ay malaman mong ang pagsusulat ko ay hindi libangan ito ang tanging paraan ko upang sabihin sa'yo ang mga bagay na hindi ko kayang bigkasin.
+
+At sana, sa pagitan ng mga salitang ito, maramdaman mo ang totoo.`,
+
+        'meaningful': `Nakakaawa ang mga lansangan na hindi mo kilala.
+
+Hindi dahil sa dinadala ka nila sa maling lugar.
+
+Kundi dahil ipinapaalala nila sa iyo ang mga lugar na dapat sana'y kasama mo.
+
+Ang pagkaligaw ay hindi tungkol sa heograpiya.
+
+Ito ay tungkol sa pag-iisip ng isang tao sa gitna ng lahat ng hindi mo maintindihan.
+
+At sa hindi malamang paraan, ang pag-iisip na iyon ay nagiging mas pamilyar kaysa sa anumang karatula o direksyon.
+
+Nakakatawa, hindi ba?
+
+Na sa gitna ng isang lungsod na hindi mo kilala,
+
+sa ilalim ng ulan na hindi mo inaasahan,
+
+ang una mong naisip ay kung paano mo ito ikukuwento sa kanya
+
+na para bang ang pag-ikwento ay mas mahalaga kaysa sa mismong karanasan.
+
+Ngunit marahil iyon ang kahulugan ng pag-ibig.
+
+Hindi ang mga magagandang sandali.
+
+Kundi ang mga sandaling gusto mong ibahagi ang iyong pagkaligaw.
+
+Ang mga sandaling gusto mong may makarinig ng iyong pagod.
+
+Ang mga sandaling gusto mong may umunawa sa iyong kalituhan.
+
+Kaya't kung sakaling magtagpo muli ang ating mga daan,
+
+nais kong malaman mo na ang bawat lansangang tinahak ko
+
+na hindi ka kasama
+
+ay isang lansangang pinili kong balikan,
+
+hindi dahil sa mayroon akong nakalimutan,
+
+kundi dahil alam kong may naghihintay sa dulo.
+
+At ang paghihintay na iyon
+
+ang paghihintay na iyon ang nagbibigay kahulugan sa bawat pagkaligaw.
+
+Alam mo, sa tuwing naliligaw ako sa buhay man o sa isip—ang unang bagay na hinahanap ko ay ang alaala mo. Hindi dahil sa alam kong makakapagbigay ka ng sagot, kundi dahil sa presensya mo lang, parang nagiging mas maayos ang lahat.
+
+At natatakot ako na baka isipin mong wala lang ito. Na baka akala mo ang lahat ng ito ay isang laro—isang libangan sa mga panahong walang magawa. Ngunit ang totoo, ang bawat pag-iisip ko sa'yo ay may halaga. Ang bawat sandaling naaalala kita ay may bigat.
+
+Kaya't kung nababasa mo ito, sana ay malaman mong hindi ito laro.
+
+Sana ay malaman mong ang bawat pagkaligaw ko ay may kasamang paghahanap.
+
+At ang paghahanap na iyon ang paghahanap na iyon ay patungo sa'yo.
+
+Dahil sa lahat ng mga lansangang tinahak ko, ikaw lang ang naging tahanan na hindi ko kailangang hanapin. Ikaw lang ang naging sagot sa mga tanong na hindi ko alam na mayroon ako.
+
+Kaya't kung sakaling magtagpo muli ang ating mga daan, huwag mong isipin na ito ay nagkataon lamang.
+
+Dahil ang bawat pagkaligaw ko ay may dahilan.
+
+At ang dahilang iyon—ang dahilang iyon ay ikaw.`
     };
 
     // ---- Moods for each song ----
     const moods = {
-        'ohgiliw': '',
-        'pangakosayo': '',
-        'lovemeforwhatiam': '',
-        'panalangin': ''
+        'aphrodite': '',
+        'blue': '',
+        'troubadour': '',
+        'meaningful': ''
     };
 
     // ---- Song names for display ----
     const songNames = {
-        'ohgiliw': 'Oh, Giliw',
-        'pangakosayo': 'Pangako Sa\'yo',
-        'lovemeforwhatiam': 'Love Me For What I Am',
-        'panalangin': 'Panalangin'
+        'aphrodite': 'Aphrodite',
+        'blue': 'Blue',
+        'troubadour': 'Troubadour',
+        'meaningful': 'Meaningful'
     };
 
     // ---- Song files mapping ----
     const songFiles = {
-        'ohgiliw': 'ohgiliw.mp3',
-        'pangakosayo': 'pangakosayo.mp3',
-        'lovemeforwhatiam': 'lovemeforwhatiam.mp3',
-        'panalangin': 'panalangin.mp3'
+        'aphrodite': 'aphrodite.mp3',
+        'blue': 'blue.mp3',
+        'troubadour': 'troubadour.mp3',
+        'meaningful': 'meaningful.mp3'
     };
 
     // ---- State ----
@@ -468,7 +617,7 @@ Hindi natin kailangang malaman.`
 
     // ---- Confetti ----
     function launchConfetti() {
-        const emojis = ['🌸', '✨', '💖', '🌟', '🎵', '💫', '🌈', '🎉'];
+        const emojis = ['🌸', '✨', '💖', '🌟', '🎵', '💫', '', '🎉'];
         const container = document.getElementById('confettiContainer');
 
         for (let i = 0; i < 40; i++) {
@@ -550,13 +699,17 @@ Hindi natin kailangang malaman.`
             audio = null;
         }
 
-        audio = new Audio();
-        audio.src = songFiles[songId];
-        audio.loop = true;
-        audio.volume = isMuted ? 0 : 0.5;
+        const filePath = songFiles[songId];
+        console.log('🎵 Playing:', songId, 'File:', filePath);
 
-        audio.play().catch(error => {
-            console.log('Need user interaction first:', error);
+        audio = new Audio(filePath);
+        audio.loop = true;
+        audio.volume = isMuted ? 0 : 0.15;
+
+        audio.play().then(() => {
+            console.log('✅ Audio playing successfully');
+        }).catch(error => {
+            console.log('❌ Audio error:', error);
         });
 
         currentSong = songId;
@@ -580,7 +733,7 @@ Hindi natin kailangang malaman.`
     function toggleMute() {
         isMuted = !isMuted;
         if (audio) {
-            audio.volume = isMuted ? 0 : 0.5;
+            audio.volume = isMuted ? 0 : 0.15;
         }
         volumeToggle.textContent = isMuted ? '🔇' : '🔊';
     }
@@ -592,7 +745,7 @@ Hindi natin kailangang malaman.`
             typingInterval = null;
         }
 
-        const letterContent = letters[currentSong] || letters['ohgiliw'];
+        const letterContent = letters[currentSong] || letters['aphrodite'];
         currentLetter = letterContent;
 
         letterTextEl.innerHTML = '';
@@ -647,7 +800,7 @@ Hindi natin kailangang malaman.`
         setTimeout(() => {
             letterCard.classList.add('visible');
             startTimer();
-            
+
             const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
             if (isDark) {
                 showDarkMode();
@@ -670,10 +823,10 @@ Hindi natin kailangang malaman.`
     function handleModalContinue() {
         const selected = songSelect.value;
         if (!selected) return;
-        
+
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
         const songToPlay = isDark ? DARK_MODE_SONG : selected;
-        
+
         playSong(songToPlay);
         modalOverlay.classList.remove('active');
         openEnvelope();
@@ -693,7 +846,7 @@ Hindi natin kailangang malaman.`
         }
     });
 
-    songSelect.addEventListener('change', function() {
+    songSelect.addEventListener('change', function () {
         if (isOpen && document.documentElement.getAttribute('data-theme') !== 'dark') {
             playSong(this.value);
             if (typingInterval) {
@@ -701,7 +854,7 @@ Hindi natin kailangang malaman.`
                 typingInterval = null;
             }
             letterTextEl.textContent = '';
-            typeLetter(() => {});
+            typeLetter(() => { });
         }
     });
 
@@ -807,14 +960,14 @@ Hindi natin kailangang malaman.`
     // ---- Init ----
     loadTheme();
     modalOverlay.classList.remove('active');
-    songSelect.value = 'ohgiliw';
+    songSelect.value = 'aphrodite';
     letterCard.classList.remove('visible');
     landing.classList.remove('hidden');
     resetTimer();
 
-    console.log(' envelope ready – click to open');
-    console.log(' Songs: Oh, Giliw | Pangako Sa\'yo | Love Me For What I Am | Panalangin');
-    console.log(' Dark mode: Gallery with auto-scroll (Oh, Giliw only)');
-    console.log(' Light mode: Letter only (any song)');
-    console.log(' Keyboard: ESC to close, R to read again, M to mute, S to share, D for Dark Mode');
+    console.log('💌 envelope ready – click to open');
+    console.log('🎵 Songs: Aphrodite | Blue | Troubadour | Meaningful');
+    console.log('🌙 Dark mode: 6 photos with auto-scroll');
+    console.log('☀️ Light mode: Letter only (any song)');
+    console.log('🎵 Keyboard: ESC to close, R to read again, M to mute, S to share, D for Dark Mode');
 })();
