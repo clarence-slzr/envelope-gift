@@ -660,7 +660,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
         window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
     }
 
-    // ---- Audio function (FULL VOLUME = 1.0) ----
+    // ---- Audio function (FULL VOLUME = 1.0) with mobile fix ----
     function playSong(songId) {
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
         if (isDark && songId !== DARK_MODE_SONG) {
@@ -678,13 +678,25 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
 
         audio = new Audio(filePath);
         audio.loop = true;
-        audio.volume = isMuted ? 0 : 1.0;  // ← FULL VOLUME (1.0 = 100%)
+        audio.volume = isMuted ? 0 : 1.0;
 
-        audio.play().then(() => {
-            console.log('✅ Audio playing successfully');
-        }).catch(error => {
-            console.log('❌ Audio error:', error);
-        });
+        // --- MOBILE FIX: Play with user interaction handling ---
+        const playPromise = audio.play();
+
+        if (playPromise !== undefined) {
+            playPromise.then(() => {
+                console.log('✅ Audio playing successfully');
+            }).catch(error => {
+                console.log('❌ Audio error:', error);
+                // Mobile autoplay fix: retry on next user interaction
+                document.addEventListener('click', function playOnClick() {
+                    audio.play().then(() => {
+                        console.log('✅ Audio playing after click');
+                    }).catch(e => console.log('Still error:', e));
+                    document.removeEventListener('click', playOnClick);
+                }, { once: true });
+            });
+        }
 
         currentSong = songId;
         songTitleEl.textContent = songNames[songId];
