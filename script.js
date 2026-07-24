@@ -273,7 +273,7 @@ Hindi dahil sa sila ang pinakamabilis.
 
 Kundi dahil sila ang pinakatapat.
 
-Ang mga kamay ay maaaring magsinungaling. Ang mga labi ay maaaring mag-alinlangan. Ngunit ang mga mata—ang mga mata ay hindi marunong gumawa ng dahilan. Bago pa man mabuo ang isang salita, ang mga mata ay nakapagpasiya na.
+Ang mga kamay ay maaaring magsinungaling. Ang mga labi ay maaaring mag-alinlangan. Ngunit ang mga mata ang mga mata ay hindi marunong gumawa ng dahilan. Bago pa man mabuo ang isang salita, ang mga mata ay nakapagpasiya na.
 
 At marahil iyan ang dahilan kung bakit ang mamihlapinatapai ay hindi lamang isang salita.
 
