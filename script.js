@@ -487,9 +487,9 @@ At ang paghihintay na iyon
 
 ang paghihintay na iyon ang nagbibigay kahulugan sa bawat pagkaligaw.
 
-Alam mo, sa tuwing naliligaw ako sa buhay man o sa isip—ang unang bagay na hinahanap ko ay ang alaala mo. Hindi dahil sa alam kong makakapagbigay ka ng sagot, kundi dahil sa presensya mo lang, parang nagiging mas maayos ang lahat.
+Alam mo, sa tuwing naliligaw ako sa buhay man o sa isip ang unang bagay na hinahanap ko ay ang alaala mo. Hindi dahil sa alam kong makakapagbigay ka ng sagot, kundi dahil sa presensya mo lang, parang nagiging mas maayos ang lahat.
 
-At natatakot ako na baka isipin mong wala lang ito. Na baka akala mo ang lahat ng ito ay isang laro—isang libangan sa mga panahong walang magawa. Ngunit ang totoo, ang bawat pag-iisip ko sa'yo ay may halaga. Ang bawat sandaling naaalala kita ay may bigat.
+At natatakot ako na baka isipin mong wala lang ito. Na baka akala mo ang lahat ng ito ay isang laro isang libangan sa mga panahong walang magawa. Ngunit ang totoo, ang bawat pag-iisip ko sa'yo ay may halaga. Ang bawat sandaling naaalala kita ay may bigat.
 
 Sana ay malaman mong ang bawat pagkaligaw ko ay may kasamang paghahanap.
 
