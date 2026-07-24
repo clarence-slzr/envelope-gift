@@ -331,29 +331,15 @@ At hindi iyon ang pag-ibig na para sa atin.
 
 Alam mo, sa tuwing tahimik tayo, iniisip ko kung ano ang hindi mo sinasabi. Kung may mga salitang pinipigilan mo tulad ng mga salitang pinipigilan ko rin. At sa katahimikang iyon, parang nagkakaroon ng sariling wika ang ating mga puso. Isang wikang hindi kailangan ng tunog, ngunit puno ng kahulugan.
 
-Natatakot ako na baka isipin mong laro lang ang lahat ng ito. Na baka akala mo ay walang lalim ang bawat pag-uusap natin. Ngunit ang totoo, ang bawat salitang hindi mo sinasabi ay siyang binubuo ko ng mga tanong sa isip ko. Ang bawat pagtawa mo, ang bawat sandaling tumitingin ka sa akin na parang may gustong sabihin lahat ng iyon ay may bigat.
-
-At ang bigat na iyon, hindi ko kayang ipanggap na wala lang.
-
-Kaya't kung nababasa mo ito, sana ay malaman mong hindi ito laro.
-
-Sana ay malaman mong ang bawat salitang isinusulat ko ay may dugo at pawis at luha sa likod nito.
-
-Sana ay malaman mong hindi ako natatakot sa sagot.
-
-Natatakot ako sa panahong sasabihin mong wala lang pala ang lahat ng ito.`,
+Na baka akala mo ay walang lalim ang bawat pag-uusap. Ngunit ang totoo, ang bawat salitang hindi mo sinasabi ay siyang binubuo ng mga tanong sa isip ko.`,
 
         'blue': `Ang mga bituin ay hindi namamatay.
 
 Nagkukunwari lang silang nawawala.
 
-Sapagkat ang liwanag na iniwan nila ay patuloy na naglalakbay—sa kabila ng distansya, sa kabila ng panahon, sa kabila ng lahat ng bagay na nagsasabing wala na.
+Sapagkat ang liwanag na iniwan nila ay patuloy na naglalakbay sa kabila ng distansya, sa kabila ng panahon, sa kabila ng lahat ng bagay na nagsasabing wala na.
 
-Nakakatawa.
-
-Ang mga astronomo ay gumugugol ng kanilang buong buhay sa pag-aaral ng liwanag na matagal nang wala.
-
-At ako naman, ginugugol ko ang aking mga gabi sa pag-aaral ng liwanag na iniwan mo.
+Nakakatawa ang mga astronomo ay gumugugol ng kanilang buong buhay sa pag-aaral ng liwanag na matagal nang wala.
 
 Sapagkat ang pag-ibig ay hindi rin naman talaga nagsisimula sa kasalukuyan.
 
@@ -363,7 +349,7 @@ Sa isang pangungusap na hindi mo pa nasasabi, ngunit alam mong totoo.
 
 Sa isang distansya na hindi mo kayang sukatin, ngunit alam mong may naghihintay sa dulo.
 
-Napagtanto ko na ang bawat pag-uusap natin ay isang pagdating ng liwanag.
+Napagtanto na ang bawat pag-uusap natin ay isang pagdating ng liwanag.
 
 Hindi ko nakikilala ang kung sino ka ngayon.
 
@@ -397,15 +383,13 @@ ay ang mga liwanag na naglakbay ng pinakamalayo
 
 bago tuluyang makarating sa mga mata ng isang taong handa nang tumingin.
 
-At alam mo ba, sa tuwing nag-uusap tayo, pakiramdam ko ay may bahagi ng iyo na hindi ko pa naaabot. May distansya na hindi ko kayang sukatin hindi pisikal, kundi emosyonal. At sa distansyang iyon, nagtataka ako kung may mga bagay bang hindi mo sinasabi dahil sa tingin mo'y hindi ko maiintindihan.
+At alam mo ba, sa tuwing nag-uusap, pakiramdam ko ay may bahagi ng iyo na hindi ko pa naaabot. May distansya na hindi ko kayang sukatin hindi pisikal, kundi emosyonal. At sa distansyang iyon, nagtataka ako kung may mga bagay bang hindi mo sinasabi dahil sa tingin mo'y hindi ko maiintindihan.
 
 Ngunit gusto kong malaman mo na handa akong maghintay. Handa akong tumanggap ng liwanag na darating kahit gaano pa katagal. Dahil ang mga bagay na mahalaga ay hindi dumarating nang madalian. Ang mga bagay na totoo ay nangangailangan ng panahon.
 
-At sa panahong iyon, matutuklasan ko kung sino ka talaga—hindi ang kung sino ka ngayon, kundi ang kung sino ka sa kabuuan ng iyong paglalakbay.
+At sa panahong iyon, matutuklasan ko kung sino ka talaga hindi ang kung sino ka ngayon, kundi ang kung sino ka sa kabuuan ng iyong paglalakbay.
 
-Kaya't kung nag-aalala ka na baka hindi ko maintindihan, huwag. Dahil ang pag-unawa ay hindi nangyayari sa isang iglap. Ito ay nangyayari sa bawat pag-uusap, sa bawat pagtawa, sa bawat sandaling pinipili mong magtiwala.
-
-At kahit gaano katagal, handa akong maghintay para sa liwanag na iyon.`,
+Kaya't kung nag-aalala ka na baka hindi ko maintindihan, huwag. Dahil ang pag-unawa ay hindi nangyayari sa isang iglap. Ito ay nangyayari sa bawat pag-uusap, sa bawat pagtawa, sa bawat sandaling pinipili mong magtiwala.`,
 
         'troubadour': `Alam mo ba kung ano ang pinakamahirap na bahagi ng pagsusulat?
 
@@ -420,8 +404,6 @@ Huli para sa sandaling iyon.
 Huli para sa damdaming iyon.
 
 Huli para sa taong dapat sanang nakabasa nito noong kailangan pa nila.
-
-Ngunit patuloy pa rin akong nagsusulat.
 
 Dahil ang pagsusulat ay hindi para sa kasalukuyan.
 
@@ -445,21 +427,15 @@ parehong naghahanap ng paraan upang magkaintindihan.
 
 Kaya't kung binabasa mo ito ngayon,
 
-alam mo na ang bawat linyang ito ay isang piraso ng isang bagay na matagal ko nang gustong sabihin
+alam mo na ang bawat linyang ito ay isang piraso ng isang bagay.
 
-ngunit hindi ko alam kung paano.
-
-Hanggang sa ngayon.
-
-Alam mo, madalas kong isipin na ang mga salita ay hindi sapat. Na kahit gaano ko pa kaganda isulat ang nararamdaman ko, may mga bagay pa rin na hindi kayang ipahayag ng wika. Ngunit patuloy pa rin akong nagsusulat hindi dahil sa naniniwala akong may magbabago, kundi dahil ito na lang ang paraan ko upang ipakita na ang lahat ng ito ay totoo.
-
-Na hindi ito laro.
+Madalas kong isipin na ang mga salita ay hindi sapat. Na kahit gaano ko pa kaganda isulat ang nararamdaman, may mga bagay pa rin na hindi kayang ipahayag ng wika. Ngunit patuloy pa rin nagsusulat hindi dahil sa naniniwala akong may magbabago, kundi dahil ito na lang ang paraan ko upang ipakita na ang lahat ng ito ay totoo.
 
 Na ang bawat salita ay may pinaghuhugutan ng bigat.
 
 Na ang bawat letra ay may bahagi ng akin na hindi ko kayang ibigay sa ibang paraan.
 
-Kaya't kung nababasa mo ito ngayon, sana ay malaman mong ang bawat linyang ito ay isang piraso ng aking puso na hindi ko kayang ipadala nang direkta. Sana ay malaman mong ang pagsusulat ko ay hindi libangan ito ang tanging paraan ko upang sabihin sa'yo ang mga bagay na hindi ko kayang bigkasin.
+Kaya't kung nababasa mo, sana ay malaman mong ang bawat linyang ito ay isang piraso ng aking puso na hindi ko kayang ipadala nang direkta. Sana ay malaman mong ang pagsusulat ko ay hindi libangan ito ang tanging paraan ko upang sabihin sa'yo ang mga bagay na hindi ko kayang bigkasin.
 
 At sana, sa pagitan ng mga salitang ito, maramdaman mo ang totoo.`,
 
@@ -475,7 +451,7 @@ Ito ay tungkol sa pag-iisip ng isang tao sa gitna ng lahat ng hindi mo maintindi
 
 At sa hindi malamang paraan, ang pag-iisip na iyon ay nagiging mas pamilyar kaysa sa anumang karatula o direksyon.
 
-Nakakatawa, hindi ba?
+Hindi ba at nakakatawa?
 
 Na sa gitna ng isang lungsod na hindi mo kilala,
 
@@ -514,8 +490,6 @@ ang paghihintay na iyon ang nagbibigay kahulugan sa bawat pagkaligaw.
 Alam mo, sa tuwing naliligaw ako sa buhay man o sa isip—ang unang bagay na hinahanap ko ay ang alaala mo. Hindi dahil sa alam kong makakapagbigay ka ng sagot, kundi dahil sa presensya mo lang, parang nagiging mas maayos ang lahat.
 
 At natatakot ako na baka isipin mong wala lang ito. Na baka akala mo ang lahat ng ito ay isang laro—isang libangan sa mga panahong walang magawa. Ngunit ang totoo, ang bawat pag-iisip ko sa'yo ay may halaga. Ang bawat sandaling naaalala kita ay may bigat.
-
-Kaya't kung nababasa mo ito, sana ay malaman mong hindi ito laro.
 
 Sana ay malaman mong ang bawat pagkaligaw ko ay may kasamang paghahanap.
 
