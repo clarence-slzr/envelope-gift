@@ -501,7 +501,7 @@ Kaya't kung sakaling magtagpo muli ang ating mga daan, huwag mong isipin na ito 
 
 Dahil ang bawat pagkaligaw ko ay may dahilan.
 
-At ang dahilang iyon—ang dahilang iyon ay ikaw.`
+At ang dahilang iyon ang dahilang iyon ay ikaw.`
     };
 
     // ---- Moods for each song ----
