@@ -39,7 +39,7 @@
     const gallerySection = document.getElementById('gallerySection');
 
     // ---- Only ONE song in dark mode ----
-    const DARK_MODE_SONG = 'aphrodite';
+    const DARK_MODE_SONG = 'magnolia';
 
     // ---- Gallery Data (6 PHOTOS: b, c, e, i, k, l) ----
     const galleryData = [
@@ -199,7 +199,7 @@
             localStorage.setItem('theme', 'light');
             stopAutoScroll();
             showLightMode();
-            const currentSong = songSelect.value || 'aphrodite';
+            const currentSong = songSelect.value || 'magnolia';
             playSong(currentSong);
             if (isOpen) {
                 if (typingInterval) {
@@ -265,21 +265,21 @@
         }
     }
 
-    // ---- MGA LIHAM ----
+    // ---- MGA LIHAM (Sagot sa mga link na sinend niya) ----
     const letters = {
-        'aphrodite': `Alam mo ba kung bakit ang mga mata ang unang bahagi ng katawan na natutong umibig?
+        'magnolia': `Alam mo ba kung bakit ang mga mata ang unang bahagi ng katawan na natutong umibig?
 
 Hindi dahil sa sila ang pinakamabilis.
 
 Kundi dahil sila ang pinakatapat.
 
-Ang mga kamay ay maaaring magsinungaling. Ang mga labi ay maaaring mag-alinlangan. Ngunit ang mga mata ang mga mata ay hindi marunong gumawa ng dahilan. Bago pa man mabuo ang isang salita, ang mga mata ay nakapagpasiya na.
+Ang mga kamay ay maaaring magsinungaling. Ang mga labi ay maaaring mag-alinlangan. Ngunit ang mga mata ay hindi marunong gumawa ng dahilan. Bago pa man mabuo ang isang salita, ang mga mata ay nakapagpasiya na.
 
 At marahil iyan ang dahilan kung bakit ang mamihlapinatapai ay hindi lamang isang salita.
 
 Ito ay isang pag-amin.
 
-Isang pag-amin na ang katahimikan ay hindi kawalan ng salita. Ito ay isang wika isang wika ng mga bagay na hindi pa kayang bigkasin ng bibig, ngunit matagal nang alam ng puso.
+Isang pag-amin na ang katahimikan ay hindi kawalan ng salita. Ito ay isang wika ng mga bagay na hindi pa kayang bigkasin ng bibig, ngunit matagal nang alam ng puso.
 
 Sinasabi ng mga Yaghan na ang pinakamahabang paglalakbay ay hindi ang pagitan ng dalawang lugar. Kundi ang pagitan ng dalawang pusong parehong handa na, ngunit parehong naghihintay.
 
@@ -299,39 +299,17 @@ Minsan, ito ay nagsisimula sa isang sulyap na tumagal ng isang segundo nang mas 
 
 Minsan, ito ay nagsisimula sa isang kamay na halos umabot.
 
-Minsan, ito ay nagsisimula sa isang salitang hindi mo alam na kailangan mong sabihin hanggang sa makita mo ang mga mata ng taong dapat mong sabihan.
+Minsan, ito ay nagsisimula sa isang salitang hindi alam na kailangan mong sabihin hanggang sa makita mo ang mga mata ng taong dapat mong sabihan.
 
-Kaya't kung sakaling tayo ay magtagpo sa sandaling iyon
+Kaya't kung sakaling magtagpo ang dalawang mata sa sandaling iyon, ang sandaling ang lahat ay nagtanong na ng lahat, at ang mga labi ay naghihintay pa rin, dapat malaman na ang katahimikan ay hindi dapat katakutan.
 
-ang sandaling ang ating mga mata ay nagtanong na ng lahat,
+Ang dapat katakutan ay ang mga bagay na hindi na natutong magsalita.
 
-at ang ating mga labi ay naghihintay pa rin
+Ang dapat katakutan ay ang mga salitang nanatili sa bibig, hanggang sa sila ay nalimutan na.
 
-nais kong malaman mo ito:
+Kaya't kung dumating ang sandaling iyon, huwag hayaang ang mga mata lamang ang maglakas-loob.
 
-Hindi ako natatakot sa katahimikan.
-
-Natatakot ako sa mga bagay na hindi na natutong magsalita.
-
-Natatakot ako sa mga salitang nanatili sa bibig,
-
-hanggang sa sila ay nalimutan na.
-
-Kaya't kung dumating ang sandaling iyon
-
-at umaasa akong darating ito
-
-huwag nating hayaang ang ating mga mata lamang ang maglakas-loob.
-
-Sapagkat ang pag-ibig na nananatili lamang sa sulyap
-
-ay isang pag-ibig na natutong mabuhay nang hindi humihinga.
-
-At hindi iyon ang pag-ibig na para sa atin.
-
-Alam mo, sa tuwing tahimik tayo, iniisip ko kung ano ang hindi mo sinasabi. Kung may mga salitang pinipigilan mo tulad ng mga salitang pinipigilan ko rin. At sa katahimikang iyon, parang nagkakaroon ng sariling wika ang ating mga puso. Isang wikang hindi kailangan ng tunog, ngunit puno ng kahulugan.
-
-Na baka akala mo ay walang lalim ang bawat pag-uusap. Ngunit ang totoo, ang bawat salitang hindi mo sinasabi ay siyang binubuo ng mga tanong sa isip ko.`,
+Sapagkat ang pag-ibig na nananatili lamang sa sulyap ay isang pag-ibig na natutong mabuhay nang hindi humihinga.`,
 
         'blue': `Ang mga bituin ay hindi namamatay.
 
@@ -345,17 +323,15 @@ Sapagkat ang pag-ibig ay hindi rin naman talaga nagsisimula sa kasalukuyan.
 
 Nagsisimula ito sa isang alaala ng isang bagay na hindi pa nangyayari.
 
-Sa isang pangungusap na hindi mo pa nasasabi, ngunit alam mong totoo.
+Sa isang pangungusap na hindi pa nasasabi, ngunit alam mong totoo.
 
-Sa isang distansya na hindi mo kayang sukatin, ngunit alam mong may naghihintay sa dulo.
+Sa isang distansya na hindi kayang sukatin, ngunit alam mong may naghihintay sa dulo.
 
-Napagtanto na ang bawat pag-uusap natin ay isang pagdating ng liwanag.
+Napagtanto na ang bawat pag-uusap ay isang pagdating ng liwanag.
 
-Hindi ko nakikilala ang kung sino ka ngayon.
+Hindi nakikilala ang kung sino ka ngayon.
 
-Nakikilala ko ang liwanag ng kung sino ka
-
-ang liwanag na naglakbay ng mga taon bago makarating sa akin.
+Nakikilala ang liwanag ng kung sino ka, ang liwanag na naglakbay ng mga taon bago makarating sa akin.
 
 At marahil iyon ang dahilan kung bakit ang pag-unawa ay hindi nagmamadali.
 
@@ -367,29 +343,15 @@ Kapag ang distansya ay nasukat na.
 
 Kapag ang dilim ay nagsawa nang maghintay.
 
-Kaya't kung mayroon mang bahagi ng iyo na hindi ko pa nakikita, hayaan mo itong maglakbay.
+Kaya't kung mayroon mang bahagi na hindi pa nakikita, hayaan itong maglakbay.
 
-Hindi ko kailangan ang agarang kasagutan.
+Hindi kailangan ang agarang kasagutan.
 
-Kailangan ko ang liwanag na darating
+Kailangan ang liwanag na darating, kahit gaano pa katagal.
 
-kahit gaano pa katagal.
+Sapagkat kung ang mga bituin ay nagtuturo ng isang bagay, iyon ay ang katotohanang ang pinakamagandang liwanag ay ang mga liwanag na naglakbay ng pinakamalayo bago tuluyang makarating sa mga mata ng isang taong handa nang tumingin.
 
-Sapagkat kung ang mga bituin ay nagtuturo sa akin ng isang bagay,
-
-iyon ay ang katotohanang ang pinakamagandang liwanag
-
-ay ang mga liwanag na naglakbay ng pinakamalayo
-
-bago tuluyang makarating sa mga mata ng isang taong handa nang tumingin.
-
-At alam mo ba, sa tuwing nag-uusap, pakiramdam ko ay may bahagi ng iyo na hindi ko pa naaabot. May distansya na hindi ko kayang sukatin hindi pisikal, kundi emosyonal. At sa distansyang iyon, nagtataka ako kung may mga bagay bang hindi mo sinasabi dahil sa tingin mo'y hindi ko maiintindihan.
-
-Ngunit gusto kong malaman mo na handa akong maghintay. Handa akong tumanggap ng liwanag na darating kahit gaano pa katagal. Dahil ang mga bagay na mahalaga ay hindi dumarating nang madalian. Ang mga bagay na totoo ay nangangailangan ng panahon.
-
-At sa panahong iyon, matutuklasan ko kung sino ka talaga hindi ang kung sino ka ngayon, kundi ang kung sino ka sa kabuuan ng iyong paglalakbay.
-
-Kaya't kung nag-aalala ka na baka hindi ko maintindihan, huwag. Dahil ang pag-unawa ay hindi nangyayari sa isang iglap. Ito ay nangyayari sa bawat pag-uusap, sa bawat pagtawa, sa bawat sandaling pinipili mong magtiwala.`,
+Ang pag-unawa ay hindi nangyayari sa isang iglap. Ito ay nangyayari sa bawat pag-uusap, sa bawat pagtawa, sa bawat sandaling pinipiling magtiwala.`,
 
         'troubadour': `Alam mo ba kung ano ang pinakamahirap na bahagi ng pagsusulat?
 
@@ -397,7 +359,7 @@ Hindi ang paghahanap ng tamang salita.
 
 Hindi ang pagbuo ng wastong pangungusap.
 
-Kundi ang pagtanggap na ang lahat ng iyong isinusulat ay laging darating nang huli.
+Kundi ang pagtanggap na ang lahat ng isinusulat ay laging darating nang huli.
 
 Huli para sa sandaling iyon.
 
@@ -409,9 +371,7 @@ Dahil ang pagsusulat ay hindi para sa kasalukuyan.
 
 Ang pagsusulat ay para sa kinabukasan.
 
-Para sa isang araw na babalikan mo ang mga salitang ito at sasabihin mo:
-
-"Ah, ito na pala ang ibig niyang sabihin noon."
+Para sa isang araw na babalikan mo ang mga salitang ito at sasabihin mo: "Ah, ito na pala ang ibig niyang sabihin noon."
 
 Sapagkat ang pag-ibig ay hindi nabubuhay sa mga salita.
 
@@ -421,21 +381,17 @@ Sa kung ano ang hindi naisulat.
 
 Sa kung ano ang hindi nasabi.
 
-Sa kung ano ang nanatili sa pagitan ng dalawang pusong
+Sa kung ano ang nanatili sa pagitan ng dalawang pusong parehong naghahanap ng paraan upang magkaintindihan.
 
-parehong naghahanap ng paraan upang magkaintindihan.
+Kaya't kung binabasa mo ito ngayon, alam mong ang bawat linyang ito ay isang piraso ng isang bagay.
 
-Kaya't kung binabasa mo ito ngayon,
+Madalas isipin na ang mga salita ay hindi sapat. Na kahit gaano pa kaganda isulat ang nararamdaman, may mga bagay pa rin na hindi kayang ipahayag ng wika. Ngunit patuloy pa rin nagsusulat hindi dahil sa naniniwala na may magbabago, kundi dahil ito na lang ang paraan upang ipakita na ang lahat ng ito ay totoo.
 
-alam mo na ang bawat linyang ito ay isang piraso ng isang bagay.
+Ang bawat salita ay may pinaghuhugutan ng bigat.
 
-Madalas kong isipin na ang mga salita ay hindi sapat. Na kahit gaano ko pa kaganda isulat ang nararamdaman, may mga bagay pa rin na hindi kayang ipahayag ng wika. Ngunit patuloy pa rin nagsusulat hindi dahil sa naniniwala akong may magbabago, kundi dahil ito na lang ang paraan ko upang ipakita na ang lahat ng ito ay totoo.
+Ang bawat letra ay may bahagi na hindi kayang ibigay sa ibang paraan.
 
-Na ang bawat salita ay may pinaghuhugutan ng bigat.
-
-Na ang bawat letra ay may bahagi ng akin na hindi ko kayang ibigay sa ibang paraan.
-
-Kaya't kung nababasa mo, sana ay malaman mong ang bawat linyang ito ay isang piraso ng aking puso na hindi ko kayang ipadala nang direkta. Sana ay malaman mong ang pagsusulat ko ay hindi libangan ito ang tanging paraan ko upang sabihin sa'yo ang mga bagay na hindi ko kayang bigkasin.
+Kaya't kung nababasa mo, sana ay malaman mong ang bawat linyang ito ay isang piraso ng puso na hindi kayang ipadala nang direkta. Sana ay malaman mong ang pagsusulat ay hindi libangan ito ang tanging paraan upang sabihin ang mga bagay na hindi kayang bigkasin.
 
 At sana, sa pagitan ng mga salitang ito, maramdaman mo ang totoo.`,
 
@@ -451,15 +407,7 @@ Ito ay tungkol sa pag-iisip ng isang tao sa gitna ng lahat ng hindi mo maintindi
 
 At sa hindi malamang paraan, ang pag-iisip na iyon ay nagiging mas pamilyar kaysa sa anumang karatula o direksyon.
 
-Hindi ba at nakakatawa?
-
-Na sa gitna ng isang lungsod na hindi mo kilala,
-
-sa ilalim ng ulan na hindi mo inaasahan,
-
-ang una mong naisip ay kung paano mo ito ikukuwento sa kanya
-
-na para bang ang pag-ikwento ay mas mahalaga kaysa sa mismong karanasan.
+Nakakatawa, na sa gitna ng isang lungsod na hindi mo kilala, sa ilalim ng ulan na hindi mo inaasahan, ang una mong naisip ay kung paano mo ito ikukuwento sa kanya na para bang ang pag-ikwento ay mas mahalaga kaysa sa mismong karanasan.
 
 Ngunit marahil iyon ang kahulugan ng pag-ibig.
 
@@ -471,29 +419,15 @@ Ang mga sandaling gusto mong may makarinig ng iyong pagod.
 
 Ang mga sandaling gusto mong may umunawa sa iyong kalituhan.
 
-Kaya't kung sakaling magtagpo muli ang ating mga daan,
+Kaya't kung sakaling magtagpo muli ang mga daan, nais kong malaman mo na ang bawat lansangang tinahak ko na hindi ka kasama ay isang lansangang pinili kong balikan, hindi dahil sa mayroon akong nakalimutan, kundi dahil alam kong may naghihintay sa dulo.
 
-nais kong malaman mo na ang bawat lansangang tinahak ko
+At ang paghihintay na iyon ang nagbibigay kahulugan sa bawat pagkaligaw.
 
-na hindi ka kasama
+Ang bawat pag-iisip ay may halaga. Ang bawat sandaling naaalala ay may bigat.
 
-ay isang lansangang pinili kong balikan,
+Ang bawat pagkaligaw ay may kasamang paghahanap.
 
-hindi dahil sa mayroon akong nakalimutan,
-
-kundi dahil alam kong may naghihintay sa dulo.
-
-At ang paghihintay na iyon
-
-ang paghihintay na iyon ang nagbibigay kahulugan sa bawat pagkaligaw.
-
-Alam mo, sa tuwing naliligaw ako sa buhay man o sa isip ang unang bagay na hinahanap ko ay ang alaala mo. Hindi dahil sa alam kong makakapagbigay ka ng sagot, kundi dahil sa presensya mo lang, parang nagiging mas maayos ang lahat.
-
-At natatakot ako na baka isipin mong wala lang ito. Na baka akala mo ang lahat ng ito ay isang laro isang libangan sa mga panahong walang magawa. Ngunit ang totoo, ang bawat pag-iisip ko sa'yo ay may halaga. Ang bawat sandaling naaalala kita ay may bigat.
-
-Sana ay malaman mong ang bawat pagkaligaw ko ay may kasamang paghahanap.
-
-At ang paghahanap na iyon ang paghahanap na iyon ay patungo sa'yo.
+At ang paghahanap na iyon ay patungo sa'yo.
 
 Dahil sa lahat ng mga lansangang tinahak ko, ikaw lang ang naging tahanan na hindi ko kailangang hanapin. Ikaw lang ang naging sagot sa mga tanong na hindi ko alam na mayroon ako.
 
@@ -501,20 +435,19 @@ Kaya't kung sakaling magtagpo muli ang ating mga daan, huwag mong isipin na ito 
 
 Dahil ang bawat pagkaligaw ko ay may dahilan.
 
-At ang dahilang iyon ang dahilang iyon ay ikaw.`
+At ang dahilang iyon ay ikaw.`
     };
-
     // ---- Moods for each song ----
     const moods = {
-        'aphrodite': '',
-        'blue': '',
-        'troubadour': '',
-        'meaningful': ''
+        'magnolia': '🌺',
+        'blue': '💙',
+        'troubadour': '🎵',
+        'meaningful': '✨'
     };
 
     // ---- Song names for display ----
     const songNames = {
-        'aphrodite': 'Aphrodite',
+        'magnolia': 'Magnolia',
         'blue': 'Blue',
         'troubadour': 'Troubadour',
         'meaningful': 'Meaningful'
@@ -522,7 +455,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
 
     // ---- Song files mapping ----
     const songFiles = {
-        'aphrodite': 'aphrodite.mp3',
+        'magnolia': 'magnolia.mp3',
         'blue': 'blue.mp3',
         'troubadour': 'troubadour.mp3',
         'meaningful': 'meaningful.mp3'
@@ -660,7 +593,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
         window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
     }
 
-    // ---- Audio function (FULL VOLUME = 1.0) with mobile fix ----
+    // ---- FIXED: Audio function (FULL VOLUME = 1.0) ----
     function playSong(songId) {
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
         if (isDark && songId !== DARK_MODE_SONG) {
@@ -668,6 +601,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
             songSelect.value = DARK_MODE_SONG;
         }
 
+        // Stop existing audio
         if (audio) {
             audio.pause();
             audio = null;
@@ -676,11 +610,12 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
         const filePath = songFiles[songId];
         console.log('🎵 Playing:', songId, 'File:', filePath);
 
+        // Create new audio
         audio = new Audio(filePath);
         audio.loop = true;
         audio.volume = isMuted ? 0 : 1.0;
 
-        // --- MOBILE FIX: Play with user interaction handling ---
+        // Try to play
         const playPromise = audio.play();
 
         if (playPromise !== undefined) {
@@ -688,13 +623,16 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
                 console.log('✅ Audio playing successfully');
             }).catch(error => {
                 console.log('❌ Audio error:', error);
-                // Mobile autoplay fix: retry on next user interaction
-                document.addEventListener('click', function playOnClick() {
+                // For mobile: retry on user interaction
+                const playOnInteraction = function () {
                     audio.play().then(() => {
-                        console.log('✅ Audio playing after click');
+                        console.log('✅ Audio playing after user interaction');
                     }).catch(e => console.log('Still error:', e));
-                    document.removeEventListener('click', playOnClick);
-                }, { once: true });
+                    document.removeEventListener('click', playOnInteraction);
+                    document.removeEventListener('touchstart', playOnInteraction);
+                };
+                document.addEventListener('click', playOnInteraction);
+                document.addEventListener('touchstart', playOnInteraction);
             });
         }
 
@@ -719,7 +657,10 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
     function toggleMute() {
         isMuted = !isMuted;
         if (audio) {
-            audio.volume = isMuted ? 0 : 1.0;  // ← FULL VOLUME pag unmute
+            audio.volume = isMuted ? 0 : 1.0;
+            if (!isMuted) {
+                audio.play().catch(e => console.log('Play error:', e));
+            }
         }
         volumeToggle.textContent = isMuted ? '🔇' : '🔊';
     }
@@ -731,7 +672,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
             typingInterval = null;
         }
 
-        const letterContent = letters[currentSong] || letters['aphrodite'];
+        const letterContent = letters[currentSong] || letters['magnolia'];
         currentLetter = letterContent;
 
         letterTextEl.innerHTML = '';
@@ -946,13 +887,13 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
     // ---- Init ----
     loadTheme();
     modalOverlay.classList.remove('active');
-    songSelect.value = 'aphrodite';
+    songSelect.value = 'magnolia';
     letterCard.classList.remove('visible');
     landing.classList.remove('hidden');
     resetTimer();
 
     console.log('💌 envelope ready – click to open');
-    console.log('🎵 Songs: Aphrodite | Blue | Troubadour | Meaningful');
+    console.log('🎵 Songs: Magnolia | Blue | Troubadour | Meaningful');
     console.log('🔊 Volume: FULL (100%)');
     console.log('🌙 Dark mode: 6 photos with auto-scroll');
     console.log('☀️ Light mode: Letter only (any song)');
