@@ -660,7 +660,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
         window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
     }
 
-    // ---- Audio function ----
+    // ---- Audio function (FULL VOLUME = 1.0) ----
     function playSong(songId) {
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
         if (isDark && songId !== DARK_MODE_SONG) {
@@ -678,7 +678,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
 
         audio = new Audio(filePath);
         audio.loop = true;
-        audio.volume = isMuted ? 0 : 0.15;
+        audio.volume = isMuted ? 0 : 1.0;  // ← FULL VOLUME (1.0 = 100%)
 
         audio.play().then(() => {
             console.log('✅ Audio playing successfully');
@@ -707,7 +707,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
     function toggleMute() {
         isMuted = !isMuted;
         if (audio) {
-            audio.volume = isMuted ? 0 : 0.15;
+            audio.volume = isMuted ? 0 : 1.0;  // ← FULL VOLUME pag unmute
         }
         volumeToggle.textContent = isMuted ? '🔇' : '🔊';
     }
@@ -941,6 +941,7 @@ At ang dahilang iyon ang dahilang iyon ay ikaw.`
 
     console.log('💌 envelope ready – click to open');
     console.log('🎵 Songs: Aphrodite | Blue | Troubadour | Meaningful');
+    console.log('🔊 Volume: FULL (100%)');
     console.log('🌙 Dark mode: 6 photos with auto-scroll');
     console.log('☀️ Light mode: Letter only (any song)');
     console.log('🎵 Keyboard: ESC to close, R to read again, M to mute, S to share, D for Dark Mode');
